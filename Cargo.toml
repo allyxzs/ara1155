@@ -1,0 +1,18 @@
+[package]
+name = "ara1155"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1155 Kids Companion - local child routine and care companion, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1155"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1155"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
